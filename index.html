@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProShop</title>
+   <link rel="shortcut icon" href="https://image.winudf.com/v2/image/YnIuY29tLm1vb253YWxrLnByb3Nob3BfaWNvbl8xNTEzMzU3NDAwXzAwMw/icon.png?w=184&fakeurl=1">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <div class="logo">ProShop</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleNav()">☰</div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="hero-text container">
+        <h1>Elevate Your Style</h1>
+        <p>Premium fashion & accessories with effortless delivery</p>
+        <a href="#products" class="btn">Browse Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="products container">
+    <h2>Featured Products</h2>
+    <div class="product-grid" id="product-grid">
+      <!-- Product cards injected by JS -->
+    </div>
+  </section>
+
+  <section id="cart" class="cart container">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 ProShop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
